@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Watch Rows</string>
+    <string name="empty">Nothing to show yet. Open YouTube, Crunchyroll, Jellyfin or Spotify once so they publish their rows.</string>
+    <string name="need_permission">Permission needed. On a computer, run:\nadb shell pm grant com.renxzen.watchrows android.permission.READ_TV_LISTINGS</string>
+    <string name="cannot_open">Cannot open this item</string>
+    <string name="dream_name">Jellyfin photos</string>
+</resources>
